@@ -405,9 +405,7 @@ The original source code I wrote — the Java under [`src/main/java/`](src/main/
 documentation — is released under the **MIT License** (see [`LICENSE`](LICENSE)).
 
 Everything from the game itself — sprites, audio, music, fonts, and the original GML
-source — is **© Toby Fox**, is **not** covered by the MIT License, and is **not**
-included in this repository. It is git-ignored and must be supplied locally from a
-legally obtained copy of *Undertale*. This project is non-commercial and is not
-affiliated with or endorsed by Toby Fox.
+source — is **© Toby Fox**, is **not** covered by the MIT License. This project is 
+non-commercial and is not affiliated with or endorsed by Toby Fox.
 
 ---
